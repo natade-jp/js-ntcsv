@@ -1,0 +1,67 @@
+{
+	"name": "ntcsv",
+	"version": "0.0.1",
+	"description": "A lightweight JavaScript library for parsing and generating CSV. Supports conversion between CSV text, 2D arrays, and JSON objects with customizable delimiters.",
+	"keywords": [
+		"csv",
+		"parser",
+		"stringify",
+		"convert",
+		"array",
+		"json",
+		"csv to json",
+		"json to csv",
+		"parse csv",
+		"generate csv",
+		"library"
+	],
+	"author": "natade-jp <natade3@gmail.com> (https://github.com/natade-jp)",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/natade-jp/js-ntcsv.git"
+	},
+	"license": "MIT",
+	"source": "./src/NTCsv.js",
+	"main": "./build/esm/NTCsv.js",
+	"types": "./build/type/NTCsv.d.ts",
+	"exports": {
+		".": {
+			"browser": "./build/umd/NTCsv.js",
+			"umd": "./build/umd/NTCsv.js",
+			"import": "./build/esm/NTCsv.js",
+			"require": "./build/cjs/NTCsv.js"
+		}
+	},
+	"type": "module",
+	"scripts": {
+		"build": "node ./scripts/package.build.js",
+		"test": "jest",
+		"test_target": "node ./scripts/package.test.js",
+		"doc": "node ./scripts/package.doc.js",
+		"type": "node ./scripts/package.type.js"
+	},
+	"directories": {
+		"src": "./src",
+		"build": "./build"
+	},
+	"bugs": {
+		"url": "https://github.com/natade-jp/js-ntcsv/issues"
+	},
+	"homepage": "https://github.com/natade-jp/js-ntcsv",
+	"devDependencies": {
+		"@rollup/plugin-commonjs": "^28.0.3",
+		"@rollup/plugin-node-resolve": "^16.0.1",
+		"@rollup/plugin-terser": "^0.4.4",
+		"docdash": "^2.0.2",
+		"esdoc": "^1.1.0",
+		"esdoc-standard-plugin": "^1.0.0",
+		"eslint": "^9.27.0",
+		"eslint-config-prettier": "^10.1.5",
+		"ntfile": "^1.0.0",
+		"prettier": "^3.5.3",
+		"rollup": "^4.40.2",
+		"typescript": "^5.8.3"
+	},
+	"dependencies": {
+	}
+}
