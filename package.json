@@ -1,6 +1,6 @@
 {
 	"name": "ntcsv",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "A lightweight JavaScript library for parsing and generating CSV. Supports conversion between CSV text, 2D arrays, and JSON objects with customizable delimiters.",
 	"keywords": [
 		"csv",

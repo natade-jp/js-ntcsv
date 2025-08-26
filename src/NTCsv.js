@@ -5,6 +5,11 @@
  * - 区切り文字のカスタマイズ（デフォルトは `,`）
  * - ダブルクォートで囲まれたフィールドや改行を含むフィールドのパースに対応
  * - 2次元配列 ⇄ CSVテキスト、CSV配列 ⇄ JSON配列 の相互変換
+ *
+ * @class NTCsv
+ * @module NTCsv
+ * @author natade (https://github.com/natade-jp)
+ * @license MIT
  */
 export default class NTCsv {
 	/**
