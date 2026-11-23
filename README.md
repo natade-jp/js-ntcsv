@@ -7,9 +7,9 @@
 
 各種サイト一覧
 
-- [github](https://github.com/natade-jp/js-ntcsv)
+- [github](https://github.com/natade0/js-ntcsv)
 - [npm](https://www.npmjs.com/package/ntcsv)
-- [jsdoc](https://natade-jp.github.io/js-ntcsv/)
+- [jsdoc](https://natade0.github.io/js-ntcsv/)
 
 # Install
 

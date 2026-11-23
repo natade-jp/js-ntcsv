@@ -15,10 +15,10 @@
 		"generate csv",
 		"library"
 	],
-	"author": "natade-jp <natade3@gmail.com> (https://github.com/natade-jp)",
+	"author": "natade0 <natade3@gmail.com> (https://github.com/natade0)",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/natade-jp/js-ntcsv.git"
+		"url": "git+https://github.com/natade0/js-ntcsv.git"
 	},
 	"license": "MIT",
 	"source": "./src/NTCsv.js",
@@ -45,9 +45,9 @@
 		"build": "./build"
 	},
 	"bugs": {
-		"url": "https://github.com/natade-jp/js-ntcsv/issues"
+		"url": "https://github.com/natade0/js-ntcsv/issues"
 	},
-	"homepage": "https://github.com/natade-jp/js-ntcsv",
+	"homepage": "https://github.com/natade0/js-ntcsv",
 	"devDependencies": {
 		"@rollup/plugin-commonjs": "^28.0.3",
 		"@rollup/plugin-node-resolve": "^16.0.1",
